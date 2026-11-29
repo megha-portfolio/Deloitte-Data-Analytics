@@ -15,4 +15,4 @@ Problem-Solving
 
 Certificate:
 Deloitte Australia – Data Analytics Job Simulation (Forage)
-[View Deloitte Data Analytics Certificate](./YOUR_CERTIFICATE_FILE_NAME.pdf)
+[View Deloitte Certificate](./Certificate%20Delloite.pdf)
